@@ -83,9 +83,9 @@ Arquitetura
 ```
 
 Esse projeto faz parte de um ecossistema que inclui:
-- https://github.com/maikereis/training-api
-- https://github.com/maikereis/training-worker
-- https://github.com/maikereis/ray-serve-anomaly-detector
+- https://github.com/maikereis/k8s-training-api
+- https://github.com/maikereis/k8s-training-worker
+- https://github.com/maikereis/k8s-ray-serve-anomaly-detector
 
 ## Sobre
 
